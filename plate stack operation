@@ -1,0 +1,6 @@
+stack=["p1","p2","p3"]
+new_plate="p4"
+stack.append(new_plate)
+poped_plate=stack.pop()
+print("final stack: ",stack)
+print("poped plate: ",poped_plate)
